@@ -1,0 +1,27 @@
+Mundus Dev fast for Windows — unofficial community package by EmilyDuet
+=======================================================================
+
+This package is distributed free of charge, for noncommercial use only.
+
+1. Mundus Dev and Orb (app/mundus, app/orb), including the changes EmilyDuet made to them,
+   are licensed to you under the Sperid Labs agreements. You receive that license directly
+   from Sperid Labs Corp.:
+       licenses/LICENSE-Mundus-Dev-SperidLabs.md
+       licenses/LICENSE-Orb-SperidLabs.md
+   The changes are listed in THIRD-PARTY.md. EmilyDuet licenses them under the same terms.
+
+2. The installer, start.py, the local web page, app/iris360 (a small stand-in) and
+   app/flex_gemm (a PyTorch rewrite of FlexGEMM's interface) were written by EmilyDuet and
+   are offered under the same Mundus Dev agreement, so that the whole package has one set of
+   terms for its use.
+
+3. Other components keep their own licenses: see THIRD-PARTY.md and the licenses/ folder.
+   The MoGe-3 model weights are NOT in this package. They are downloaded from the official
+   Mundus Dev repository on Hugging Face when you install. Microsoft states CC BY-NC-SA 4.0
+   (noncommercial) for them.
+
+You may not sell this package, host it as a service or API, or use it for military purposes,
+surveillance or biometric identification. Read the agreements for all terms.
+
+This package is not affiliated with, or endorsed by, Sperid Labs, Microsoft or PlayCanvas.
+"Mundus Dev" is used only to identify the model.

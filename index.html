@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mundus Dev fast Windows 一鍵安裝包：360 度照片變 3D 場景（非官方）｜EmilyDuet</title>
+<meta name="description" content="拖一張 360 度照片進去，大約半分鐘變成可以轉頭看的 3D 場景。繁體中文、點一個檔安裝、附解除安裝。只在 RTX 5090 測過。">
+<style>:root{--bg:#0b0d10;--fg:#f4f6f8;--mut:#9aa4ae;--line:#232a31;--acc:#27d3f5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.75 Noto Sans TC,Microsoft JhengHei,system-ui,sans-serif}main{max-width:820px;margin:0 auto;padding:56px 22px 80px}h1{font-size:clamp(30px,5.4vw,46px);line-height:1.25;margin:0 0 10px}h1 b{color:var(--acc)}h2{font-size:22px;margin:44px 0 10px;padding-top:22px;border-top:1px solid var(--line)}p{margin:10px 0}.mut{color:var(--mut)}a{color:var(--acc)}.btn{display:inline-block;margin:22px 0 6px;padding:15px 28px;border-radius:10px;background:var(--acc);color:#04222a;font-weight:700;font-size:19px;text-decoration:none}.btn:hover{filter:brightness(1.1)}.note{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;padding:12px 16px;margin:18px 0;background:#10141a}ol,ul{padding-left:1.3em}li{margin:6px 0}code{background:#161c23;padding:2px 6px;border-radius:5px;font-size:.92em}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}footer{margin-top:50px;color:var(--mut);font-size:14px}</style>
+</head>
+<body>
+<main>
+<p class="mut">EmilyDuet｜非官方、繁體中文、免費</p>
+<h1>Mundus Dev fast<br><b>Windows 一鍵安裝包</b></h1>
+<p>拖一張 360 度照片進去，大約半分鐘變成可以轉頭看的 3D 場景。全部在你的電腦上跑，照片不會上傳。</p>
+<img src="samples/screenshot.jpg" alt="左邊拖照片進去，右邊就是做好的 3D 臥室" style="width:100%;border-radius:10px;border:1px solid var(--line)">
+<a class="btn" href="https://github.com/emilyduet/mundus-dev-fast-windows">到 GitHub 下載安裝包（免費）</a>
+<p>⭐ <b>覺得有用，請在 GitHub 頁面右上角按「Star」</b>，讓更多人找得到。（下載不用登入，按星星要先登入 GitHub）</p>
+<p class="mut">解壓縮後點「安裝.bat」。安裝時會再下載約 3.5 GB，下載前會先問你。</p>
+<div class="note"><b>這不是官方版本。</b>模型 <a href="https://github.com/speridlabs/mundus-dev">Mundus Dev</a> 是 Sperid Labs 的作品，官方只支援 Linux。我們把快速版（fast）改到能在 Windows 跑，再加上安裝程式和拖照片的網頁。</div>
+<h2>先看這三件事</h2>
+<ul>
+<li><b>要 360 度照片</b>：360 相機，或手機「全景球」拍的，寬剛好是高的 2 倍、寬至少 2048。一般照片不能用</li>
+<li><b>站在原地附近看最清楚</b>：走遠了，家具背後和沒拍到的地方會破</li>
+<li><b>不可以商用散布</b>：可以自己玩、評估、研究，不可以拿去賣或做成線上服務</li>
+</ul>
+<h2>電腦要多大</h2>
+<ul>
+<li>Windows 10 或 11（64 位元）</li>
+<li>NVIDIA 顯示卡 8 GB 以上，驅動程式 580 以上，官方建議 24 GB。<b>我們只在單張 RTX 5090（32 GB）、Windows 11 測過</b>；8 GB 是用軟體限制模擬的</li>
+<li>硬碟空約 12 GB，裝好後約 4.8 GB</li>
+</ul>
+<h2>怎麼裝</h2>
+<ol>
+<li>到 GitHub 頁面點「下載安裝包」，解壓縮到短一點的位置，例如 D:\Mundus</li>
+<li>點「安裝.bat」。先檢查顯示卡和硬碟，不夠就停</li>
+<li>看清楚要下載什麼和授權，輸入 Y 同意</li>
+<li>等它跑完。網路斷了再點一次，會接著抓</li>
+<li>點桌面的「360 照片變 3D 場景」，先按範例「臥室」試試</li>
+</ol>
+<p class="mut">Windows 可能會跳「Windows 已保護您的電腦」，因為這些檔案沒有數位簽章。你信任來源再按「其他資訊」→「仍要執行」。我們不會叫你關防毒。</p>
+<p>要移除：點「解除安裝.bat」，會刪掉程式和模型，你做好的場景會留著。</p>
+<h2>授權</h2>
+<p>Mundus Dev 和 Orb 用 Sperid Labs 的授權，我們改的部分也是同一份條款。深度模型 MoGe-3 的權重微軟標示 CC BY-NC-SA 4.0（不可商用），安裝時才從官方頁面下載，不在這一包裡。完整清單：<a href="THIRD-PARTY.md">THIRD-PARTY.md</a>、<a href="LICENSE">LICENSE</a>、<a href="README.md">說明</a></p>
+<footer>製作：<a href="https://www.youtube.com/@EmilyDuet">EmilyDuet</a>｜跟 Sperid Labs、Microsoft、PlayCanvas 沒有合作關係</footer>
+</main>
+</body>
+</html>

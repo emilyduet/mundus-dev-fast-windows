@@ -1,0 +1,13 @@
+Restricted research and evaluation assets. Not a grant of commercial or production rights.
+
+The FLUX.1 [dev] Model is licensed by Black Forest Labs Inc. under the FLUX.1 [dev] Non-Commercial License. Copyright Black Forest Labs Inc.
+IN NO EVENT SHALL BLACK FOREST LABS INC. BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH USE OF THIS MODEL.
+
+Any rights to the FLUX model are granted directly by Black Forest Labs Inc. under flux-fill/LICENSE.md.
+This bundle uses selected original components with the OneRewardDynamic transformer instead of the original transformer.
+OneReward model by ByteDance Research: https://huggingface.co/bytedance-research/OneReward
+The included transformer files are unmodified. Licensed under https://creativecommons.org/licenses/by-nc/4.0/.
+
+The DiFix models are subject to NVIDIA and Stability AI terms; see difix/ and difix-ref/ for licenses and notices.
+This Stability AI Model is licensed under the Stability AI Community License, Copyright © Stability AI Ltd. All Rights Reserved
+MoGe-3: see moge-3-vitl/LICENSE.txt.
